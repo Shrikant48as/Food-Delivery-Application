@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FeastFlow — Modern Food Delivery</title>
+  <link href="https://fonts.cdnfonts.com/css/samsung-sharp-sans" rel="stylesheet">
+  <link rel="stylesheet" href="./Styles.css">
+</head>
+<body>
+
+  <!-- Header and Navigation Section -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Feast<span>Flow</span></h1>
+        <p class="brand-tagline">Artisan kitchens delivered to your door</p>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#best-sellers">Best Sellers</a></li>
+          <li><a href="#best-restaurants">Best Restaurants</a></li>
+          <li><a href="#top-restaurants">Top Restaurants</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <span class="badge">250+ Curated Kitchens &bull; 25-Min Express Delivery</span>
+        <h2>Discover Top-Rated Restaurants &amp; Authentic Flavors Near You</h2>
+        <p class="lead">
+          Welcome to FeastFlow, your trusted culinary companion connecting hungry food lovers with
+          over 250 curated neighborhood kitchens, fine-dining bistros, and family-run eateries.
+          Whether you are craving wood-fired Neapolitan pizza, slow-simmered Indian curries,
+          hand-rolled sushi platters, or artisan street tacos, our partner restaurants prepare
+          every order fresh upon confirmation.
+        </p>
+        <p class="hero-subtext">
+          Our dedicated delivery network operates across every major district from 7:00 AM until
+          midnight, ensuring hot dishes arrive sealed, tamper-proof, and right on schedule with
+          transparent pricing and zero hidden fees.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#best-restaurants" class="btn">Explore Partner Restaurants</a>
+          <a href="#best-sellers" class="btn btn-outline">View Today's Best Sellers</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>250+</strong>
+            <span>Verified Kitchens</span>
+          </div>
+          <div class="stat-item">
+            <strong>4.9 &#9733;</strong>
+            <span>Customer Rating</span>
+          </div>
+          <div class="stat-item">
+            <strong>25 mins</strong>
+            <span>Avg. Delivery Time</span>
+          </div>
+          <div class="stat-item">
+            <strong>7 AM – 12 AM</strong>
+            <span>Daily Service</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Why FeastFlow</span>
+          <h2>About FeastFlow &amp; Our Restaurant Standards</h2>
+          <p>
+            Every meal travels from chef to table through a tightly monitored quality pipeline
+            built around freshness, speed, and culinary variety.
+          </p>
+        </div>
+
+        <div class="standards-grid">
+          <article class="standard-card">
+            <h3>Verified Partner Kitchens</h3>
+            <p>Every restaurant undergoes strict hygiene, ingredient quality, and packaging inspections before joining our platform.</p>
+          </article>
+          <article class="standard-card">
+            <h3>Real-Time Preparation</h3>
+            <p>Dishes are cooked to order by experienced chefs rather than pre-packaged in advance, preserving peak flavor and texture.</p>
+          </article>
+          <article class="standard-card">
+            <h3>Express Neighborhood Delivery</h3>
+            <p>Average doorstep arrival within 25 to 35 minutes using insulated thermal carriers built for hot and cold items.</p>
+          </article>
+          <article class="standard-card">
+            <h3>Diverse Dietary Options</h3>
+            <p>Clearly labeled vegetarian, vegan, gluten-free, high-protein, and allergen-friendly menu selections across every cuisine.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Restaurants Card Component Section (4 Restaurants) -->
+    <section id="best-restaurants" class="restaurants-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" id="top-restaurants">Curated Partners</span>
+          <h2>Best &amp; Top Restaurants</h2>
+          <p>
+            Handpicked local favorites celebrated for exceptional taste, consistent five-star customer
+            reviews, and fast kitchen turnaround times.
+          </p>
+        </div>
+
+        <div class="card-grid restaurant-grid">
+          <!-- Restaurant Card 1 -->
+          <article class="card restaurant-card">
+            <figure class="card-media">
+              <img src="https://placehold.co/640x400/181824/f5bf64?text=Saffron+Spice+Bistro" alt="Saffron Spice Bistro restaurant placeholder" width="320" height="200">
+              <figcaption class="cuisine-pill">North Indian &amp; Mughlai</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Saffron Spice Bistro</h3>
+              <p>
+                Renowned for slow-cooked tandoori platters, aromatic biryanis, and creamy paneer
+                specialties crafted with freshly roasted whole spices and organic ghee.
+              </p>
+              <ul class="meta-list">
+                <li><strong>Rating:</strong> 4.9 / 5 (1,420+ reviews)</li>
+                <li><strong>Delivery:</strong> 25 – 30 mins</li>
+                <li><strong>Location:</strong> Downtown Culinary Avenue</li>
+              </ul>
+              <button type="button" class="btn card-btn">View Restaurant Menu</button>
+            </div>
+          </article>
+
+          <!-- Restaurant Card 2 -->
+          <article class="card restaurant-card">
+            <figure class="card-media">
+              <img src="https://placehold.co/640x400/181824/ff7d87?text=Napoli+Woodfire+Oven" alt="Napoli Woodfire Oven restaurant placeholder" width="320" height="200">
+              <figcaption class="cuisine-pill">Authentic Italian</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Napoli Woodfire Oven</h3>
+              <p>
+                Serving 48-hour fermented sourdough pizzas baked in an oak-fired brick oven alongside
+                handmade tagliatelle, burrata salads, and classic tiramisu.
+              </p>
+              <ul class="meta-list">
+                <li><strong>Rating:</strong> 4.8 / 5 (980+ reviews)</li>
+                <li><strong>Delivery:</strong> 20 – 30 mins</li>
+                <li><strong>Location:</strong> Heritage Market Square</li>
+              </ul>
+              <button type="button" class="btn card-btn">View Restaurant Menu</button>
+            </div>
+          </article>
+
+          <!-- Restaurant Card 3 -->
+          <article class="card restaurant-card">
+            <figure class="card-media">
+              <img src="https://placehold.co/640x400/181824/c36bd1?text=Sakura+Sushi+House" alt="Sakura Sushi House restaurant placeholder" width="320" height="200">
+              <figcaption class="cuisine-pill">Japanese &amp; Ramen</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Sakura Sushi House</h3>
+              <p>
+                Master sushi chefs prepare sashimi platters, crispy tempura rolls, and 18-hour tonkotsu
+                ramen bowls using daily-sourced seafood and traditional broths.
+              </p>
+              <ul class="meta-list">
+                <li><strong>Rating:</strong> 4.9 / 5 (1,150+ reviews)</li>
+                <li><strong>Delivery:</strong> 30 – 40 mins</li>
+                <li><strong>Location:</strong> Riverside Harbor District</li>
+              </ul>
+              <button type="button" class="btn card-btn">View Restaurant Menu</button>
+            </div>
+          </article>
+
+          <!-- Restaurant Card 4 -->
+          <article class="card restaurant-card">
+            <figure class="card-media">
+              <img src="https://placehold.co/640x400/181824/ff9d6b?text=Verde+Street+Tacos" alt="Verde Street Tacos restaurant placeholder" width="320" height="200">
+              <figcaption class="cuisine-pill">Modern Mexican</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Verde Street Tacos</h3>
+              <p>
+                Vibrant street-style tacos on house-pressed corn tortillas, smoky chipotle burrito
+                bowls, fresh tableside guacamole, and roasted pineapple salsas.
+              </p>
+              <ul class="meta-list">
+                <li><strong>Rating:</strong> 4.7 / 5 (860+ reviews)</li>
+                <li><strong>Delivery:</strong> 20 – 25 mins</li>
+                <li><strong>Location:</strong> Westside Arts Quarter</li>
+              </ul>
+              <button type="button" class="btn card-btn">View Restaurant Menu</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Food Items Card Component Section (Best Sellers) -->
+    <section id="best-sellers" class="food-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Chef Favorites</span>
+          <h2>Best Sellers &amp; Featured Food Items</h2>
+          <p>
+            Our most-ordered signature dishes loved by thousands of customers every week. Select any
+            item below to start your order.
+          </p>
+        </div>
+
+        <div class="card-grid food-grid">
+          <!-- Food Item Card 1 -->
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/181824/f5bf64?text=Hyderabadi+Dum+Biryani" alt="Hyderabadi Chicken Biryani placeholder" width="300" height="180">
+            <h3>Hyderabadi Dum Biryani</h3>
+            <p>Fragrant aged basmati rice layered with spiced marinated chicken, caramelized onions, saffron milk, and mint raita.</p>
+            <button type="button" class="btn card-btn">Order Now</button>
+          </article>
+
+          <!-- Food Item Card 2 -->
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/181824/ff7d87?text=Classic+Margherita+Pizza" alt="Margherita Woodfire Pizza placeholder" width="300" height="180">
+            <h3>Classic Margherita Pizza</h3>
+            <p>Blistered sourdough crust topped with crushed San Marzano tomatoes, fresh mozzarella di bufala, and sweet basil leaves.</p>
+            <button type="button" class="btn card-btn">Order Now</button>
+          </article>
+
+          <!-- Food Item Card 3 -->
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/181824/c36bd1?text=Crispy+Dragon+Roll" alt="Dragon Tempura Roll placeholder" width="300" height="180">
+            <h3>Crispy Dragon Sushi Roll</h3>
+            <p>Eight handcrafted pieces of shrimp tempura, creamy avocado, cucumber, and toasted sesame drizzled with savory unagi glaze.</p>
+            <button type="button" class="btn card-btn">Order Now</button>
+          </article>
+
+          <!-- Food Item Card 4 -->
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/181824/ff9d6b?text=Smoky+Chipotle+Tacos" alt="Smoky Chipotle Taco Trio placeholder" width="300" height="180">
+            <h3>Smoky Chipotle Taco Trio</h3>
+            <p>Three warm heirloom corn tortillas filled with charred citrus-marinated fillings, pickled red onions, cilantro, and lime crema.</p>
+            <button type="button" class="btn card-btn">Order Now</button>
+          </article>
+
+          <!-- Food Item Card 5 -->
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/181824/f66aac?text=Paneer+Tikka+Masala" alt="Paneer Tikka Masala Bowl placeholder" width="300" height="180">
+            <h3>Paneer Tikka Masala Bowl</h3>
+            <p>Char-grilled cottage cheese cubes simmered in velvety spiced tomato-cashew gravy, served with garlic naan and jeera rice.</p>
+            <button type="button" class="btn card-btn">Order Now</button>
+          </article>
+
+          <!-- Food Item Card 6 -->
+          <article class="card food-card">
+            <img src="https://placehold.co/600x360/181824/fb5f5f?text=Chocolate+Lava+Cake" alt="Belgian Chocolate Lava Cake placeholder" width="300" height="180">
+            <h3>Warm Chocolate Lava Cake</h3>
+            <p>Rich dark Belgian chocolate sponge cake with a molten fudge center, dusted with cocoa and paired with vanilla bean cream.</p>
+            <button type="button" class="btn card-btn">Order Now</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="section-header">
+            <span class="section-kicker">Get In Touch</span>
+            <h2>Contact Us</h2>
+            <p>
+              Have a question about an ongoing delivery, catering request, or restaurant partnership?
+              Fill out the form below and our support team will reach out shortly.
+            </p>
+          </div>
+
+          <form class="contact-form" action="#" method="post">
+            <fieldset>
+              <legend>Customer Inquiry Form</legend>
+
+              <div class="form-group">
+                <label for="user-name">Full Name</label>
+                <input id="user-name" type="text" name="user_name" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="user-email">Email ID</label>
+                <input id="user-email" type="email" name="user_email" placeholder="example@domain.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="user-mobile">Mobile Number</label>
+                <input id="user-mobile" type="tel" name="user_mobile" placeholder="Enter 10-digit mobile number" required>
+              </div>
+
+              <button type="submit" class="btn submit-btn">Submit Inquiry</button>
+            </fieldset>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Feast<span>Flow</span> Food Delivery</h3>
+        <p>Bringing neighborhood kitchens and unforgettable meals together since 2026.</p>
+        <p class="support-hours">Customer Support Hours: Daily, 7:00 AM – 12:00 AM</p>
+      </div>
+
+      <div class="footer-social">
+        <h4>Connect With Us</h4>
+        <ul class="social-links">
+          <li>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn Logo" width="24" height="24">
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg" alt="Twitter Logo" width="24" height="24">
+              <span>Twitter</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YouTube Logo" width="24" height="24">
+              <span>YouTube</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo" width="24" height="24">
+              <span>Instagram</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 FeastFlow Food Delivery. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
